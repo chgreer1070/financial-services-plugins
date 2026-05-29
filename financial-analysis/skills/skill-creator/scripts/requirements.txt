@@ -1,0 +1,4 @@
+# Skill Creator Scripts - Python Dependencies
+
+# YAML frontmatter parsing (used by quick_validate.py / package_skill.py)
+PyYAML>=6.0
